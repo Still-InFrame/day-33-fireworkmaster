@@ -1,5 +1,7 @@
 ![Fireworks Master — aim, launch, and time the perfect burst](./public/hero.png)
 
+**Live:** https://fireworkmaster.100dayaichallenge.com
+
 <sub>Product-concept mockup — a stylized representation of the app, not a literal screenshot.</sub>
 
 # Fireworks Master
